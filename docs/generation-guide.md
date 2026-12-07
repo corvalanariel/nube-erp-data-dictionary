@@ -30,3 +30,7 @@ The scripts currently use the `es_PY` language where translations are available.
 If a translated name is not found, the scripts fall back to the base iDempiere name.
 
 The dictionary includes only active tables, views and columns.
+
+The query result headers are in English. Column descriptions and help are split into the source values (original) and the Paraguay Spanish translations (es_PY) from AD_Element_Trl. Table and view display names continue to use AD_Table_Trl with the source name as fallback. The repository schema does not provide translated table descriptions, so those remain source descriptions.
+
+After changing the SQL scripts, rerun both queries and replace the CSV exports to keep them aligned with the new headers and fields.
